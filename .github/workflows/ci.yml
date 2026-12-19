@@ -1,0 +1,18 @@
+name: CI
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  documentation-check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Starter documentation check
+        run: |
+          test -f README.md
+          test -f docs/architecture.md
+          test -f docs/safeguarding-and-privacy.md
