@@ -1,0 +1,17 @@
+.env
+.env.*
+!.env.example
+node_modules/
+.next/
+dist/
+build/
+coverage/
+__pycache__/
+.venv/
+*.pyc
+.DS_Store
+uploads/
+private-data/
+child-data/
+*.pem
+*.key
